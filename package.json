@@ -1,0 +1,20 @@
+{
+  "name": "cypress-pom-actions-allure-tags",
+  "version": "1.0.0",
+  "description": "Cypress POM + Actions projesi (Smoke/Regression, Allure report, tag yapısı, fixtures, custom commands, GitHub Actions).",
+  "scripts": {
+    "test": "node scripts/cypress.js run --browser chrome",
+    "cypress:run": "node scripts/cypress.js run --browser chrome",
+    "cypress:open": "node scripts/cypress.js open",
+    "test:smoke": "node scripts/cypress.js run --browser chrome --spec \"cypress/e2e/smoke/**/*.cy.js\"",
+    "test:regression": "node scripts/cypress.js run --browser chrome --spec \"cypress/e2e/regression/**/*.cy.js\"",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "devDependencies": {
+    "@cypress/grep": "^4.0.0",
+    "@shelex/cypress-allure-plugin": "^2.41.2",
+    "allure-commandline": "^2.27.0",
+    "cypress": "^13.12.0"
+  }
+}
