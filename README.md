@@ -81,7 +81,13 @@ Example report contents:
 
 ## Allure Report Example
 
-![Allure report dashboard showing an overview panel with nine test cases and a 100 percent completion ring, a suites list with regression and smoke suite entries, blank environment and categories sections, and an empty trend panel](docs/images/allure-report-example.png)(docs/images/allure-report-example2.png)(docs/images/allure-report-example3.png)(docs/images/allure-report-example4.png)
+![Allure Dashboard](docs/images/allure-report-example.png)
+
+![Allure Suites](docs/images/allure-report-example-2.png)
+
+![Allure Categories](docs/images/allure-report-example-3.png)
+
+![Allure Graphs](docs/images/allure-report-example-4.png)
 
 ## Tag Usage
 
