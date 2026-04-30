@@ -22,7 +22,13 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 'lts/*'
+          node-version: '20'
+
+      - name: Setup Firefox ESR
+        if: matrix.browser == 'firefox'
+        uses: browser-actions/setup-firefox@v1
+        with:
+          firefox-version: latest-esr
 
       - name: Install dependencies
         run: npm ci
@@ -30,7 +36,8 @@ jobs:
       - name: Run Cypress tests on ${{ matrix.browser }}
         env:
           CYPRESS_BROWSER: ${{ matrix.browser }}
-        run: npx cypress run --browser ${{ matrix.browser }}
+          TERM: xterm
+        run: node scripts/cypress.js run --browser ${{ matrix.browser }} --config video=false
 
       - name: Upload Cypress videos & screenshots
         if: always()
